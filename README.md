@@ -99,5 +99,12 @@ Future improvements may include:
 - Additional procurement cost optimization metrics.
 
 ---
+## AI Assistance & Acknowledgements
+
+ChatGPT (OpenAI) was used as an AI development assistant throughout this project to support architectural discussions, project planning, technical explanations, implementation suggestions, code reviews, and debugging.
+
+The project author carried out the hands-on implementation, adapted suggested solutions, executed and tested the ETL pipeline, designed the database structures, and developed the Power BI dashboard.
+
+AI-generated suggestions and code examples were reviewed and adapted as part of the development process.
 
 **OpsPulse – The Pulse of Business Operations.**
