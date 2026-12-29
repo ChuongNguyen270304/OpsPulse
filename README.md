@@ -84,7 +84,6 @@ Interactive filters allow users to explore data by purchase date, supplier, bran
 OpsPulse/
 ├── Python/       # Python ETL and tests
 ├── SQL/          # Database and table scripts
-├── PowerBI/      # Power BI dashboard
 ├── docs/         # Project documentation
 ├── README.md
 └── .gitignore
